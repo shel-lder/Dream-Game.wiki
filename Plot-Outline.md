@@ -1,9 +1,12 @@
 Plot
+
 Level One
+
 (Day cutscene)
+
 The boy wakes up. At breakfast, there may be a subtle hint that his mom isn't perfectly healthy, despite looking otherwise. 
 
-Next, he is at school at an art class, and able to choose of 3 tools/materials: paint & paint bucket, scissors, and cardboard. 
+Next, he is at school at an art class, and able to choose of 3 tools/materials: paint & paint bucket (projectile), scissors (stabby), and cardboard (stealth). 
 
 After school, he walks to his friend's house and is startled by the dog, triggering the fear. There are three responses: Get mad at friend (attack), run away (speed), ignore (defense).
 
